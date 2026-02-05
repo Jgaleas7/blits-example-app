@@ -82,7 +82,8 @@ export default Blits.Application({
   },
   routes: [
     // Demo routes
-    { path: '/', component: JwCinema, options: { keepAlive: true } },
+    { path: '/', component: Tmdb, options: { keepAlive: true } },
+    { path: '/jwcinema', component: JwCinema, options: { keepAlive: true } },
     { path: '/legacy', component: Portal, options: { keepAlive: true } },
     // Loading a route via a dynamic import
     {
